@@ -1,0 +1,21 @@
+[package]
+name = "anything-analysis"
+description = "Analyzers that turn parsed targets into evidence for Anything"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+anything-evidence = { workspace = true }
+anything-formats = { workspace = true }
+anything-disasm = { workspace = true }
+anything-js = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+anything-testkit = { workspace = true }

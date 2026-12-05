@@ -1,0 +1,8 @@
+Anything app icon (anything.svg and every file derived from it in this
+directory: anything-1024.png, anything.icns, anything.ico and hicolor/).
+
+This icon is original artwork created for this fork. It is covered by the
+repository's MIT OR Apache-2.0 license.
+
+trace.py is a tool inherited from the upstream project, covered by the
+repository's MIT OR Apache-2.0 license.
