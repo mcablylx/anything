@@ -20,9 +20,9 @@ fn built_version() -> &'static str {
     env!("ANYTHING_BUILT_VERSION")
 }
 
-/// The Nightly identity line every nightly script checks: `CraftAnything <version> (nightly-v1)`.
+/// The Nightly identity line every nightly script checks: `Anything <version> (nightly-v1)`.
 fn nightly_version_line() -> String {
-    format!("CraftAnything {}", build_flavor::version(build_flavor::BuildFlavor::NightlyV1, built_version()))
+    format!("Anything {}", build_flavor::version(build_flavor::BuildFlavor::NightlyV1, built_version()))
 }
 
 /// Whether a refusal may also open a native message box. Never on macOS (rfd's alert needs the
@@ -645,7 +645,7 @@ mod graphics_tests {
     #[test]
     fn nightly_version_line_and_refusal_dialog_follow_channel_and_platform() {
         assert_eq!(built_version(), env!("ANYTHING_BUILT_VERSION"));
-        assert!(nightly_version_line().starts_with("CraftAnything "));
+        assert!(nightly_version_line().starts_with("Anything "));
         assert!(nightly_version_line().ends_with(" (nightly-v1)"));
         assert!(refusal_dialog(build_flavor::BuildFlavor::NightlyV1, true, false));
         assert!(!refusal_dialog(build_flavor::BuildFlavor::NightlyV1, true, true));

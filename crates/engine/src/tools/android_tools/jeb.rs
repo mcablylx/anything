@@ -325,7 +325,7 @@ impl Client {
         let payload = serde_json::to_vec(body).map_err(|e| ToolError::internal(e.to_string()))?;
         let mut stream = self.connect()?;
         let mut req = format!(
-            "POST {} HTTP/1.1\r\nHost: {}\r\nUser-Agent: CraftAnything-dev\r\nContent-Type: application/json\r\nAccept: application/json, text/event-stream\r\nMCP-Protocol-Version: {PROTOCOL_VERSION}\r\nContent-Length: {}\r\nConnection: close\r\n",
+            "POST {} HTTP/1.1\r\nHost: {}\r\nUser-Agent: Anything-dev\r\nContent-Type: application/json\r\nAccept: application/json, text/event-stream\r\nMCP-Protocol-Version: {PROTOCOL_VERSION}\r\nContent-Length: {}\r\nConnection: close\r\n",
             self.ep.path,
             self.ep.host_header,
             payload.len()

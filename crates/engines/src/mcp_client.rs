@@ -352,7 +352,7 @@ impl Http {
             .https_only(self.https)
             .http_status_as_error(false)
             .max_redirects(0)
-            .user_agent("CraftAnything")
+            .user_agent("Anything")
             .timeout_connect(Some(Duration::from_secs(20)));
         if !self.https {
             // Plain HTTP is allowed only to loopback, so no proxy may carry it off this computer.

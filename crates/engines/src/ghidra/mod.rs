@@ -36,11 +36,11 @@ use std::sync::atomic::{AtomicU64, Ordering};
 use std::time::{Duration, Instant, SystemTime};
 
 /// The Java post-script we ship and run inside Ghidra (our own code).
-pub const BRIDGE_SCRIPT_NAME: &str = "CraftAnythingBridge.java";
-const BRIDGE_SCRIPT: &str = include_str!("CraftAnythingBridge.java");
+pub const BRIDGE_SCRIPT_NAME: &str = "AnythingBridge.java";
+const BRIDGE_SCRIPT: &str = include_str!("AnythingBridge.java");
 /// Our pre-script for the one-time analysis: skips Ghidra's slowest whole-program passes.
-const FAST_SCRIPT_NAME: &str = "CraftAnythingFastAnalysis.java";
-const FAST_SCRIPT: &str = include_str!("CraftAnythingFastAnalysis.java");
+const FAST_SCRIPT_NAME: &str = "AnythingFastAnalysis.java";
+const FAST_SCRIPT: &str = include_str!("AnythingFastAnalysis.java");
 
 /// A function as the deep engine sees it.
 #[derive(Debug, Clone, Serialize)]

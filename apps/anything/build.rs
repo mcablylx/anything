@@ -47,7 +47,7 @@ fn main() {
     }
     let mut res = winresource::WindowsResource::new();
     res.set_icon(build_channel::windows_icon_path(nightly))
-        .set("ProductName", if nightly { "CraftAnything Nightly" } else { "Anything" })
+        .set("ProductName", if nightly { "Anything Nightly" } else { "Anything" })
         .set(
             "FileDescription",
             if nightly { "Anything Nightly: find out how any software works" } else { "Anything: find out how any software works" },

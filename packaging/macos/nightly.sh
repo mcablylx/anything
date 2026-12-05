@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # App-owned GUI-only Nightly for Apple silicon, compile step only (no signing material):
 #
-#   $DIST/anything-<version>-macos-aarch64-nightly.zip   CraftAnything Nightly.app, unsigned
+#   $DIST/anything-<version>-macos-aarch64-nightly.zip   Anything Nightly.app, unsigned
 #
 # Usage: packaging/macos/nightly.sh --arch aarch64
 #
@@ -32,8 +32,8 @@ nightly_compile_gui
 
 APP="$NIGHTLY_WORK/stage/$MAC_NIGHTLY_APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources/docs"
-cp "$NIGHTLY_GUI" "$APP/Contents/MacOS/CraftAnything"
-chmod 755 "$APP/Contents/MacOS/CraftAnything"
+cp "$NIGHTLY_GUI" "$APP/Contents/MacOS/Anything"
+chmod 755 "$APP/Contents/MacOS/Anything"
 cp "$ROOT/assets/app-icon/anything-nightly.icns" "$APP/Contents/Resources/anything-nightly.icns"
 # Launcher admits notices under Resources/docs, not beside the icon.
 nightly_copy_notices "$APP/Contents/Resources/docs"

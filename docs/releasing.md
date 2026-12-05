@@ -101,7 +101,7 @@ Plus `SHA256SUMS.txt`.
   carries the display name. `anything-cli` sits beside it, as it does in the Windows zip: the
   app starts it as the coding agents' MCP server, so an app without it can't build (#91).
 - **Windows portable mode:** the portable zip ships `portable.txt`. While it sits next to the exe,
-  settings live in `CraftAnythingData\` (`crates/engine/src/settings.rs`).
+  settings live in `AnythingData\` (`crates/engine/src/settings.rs`).
 - **Flatpak** grants `--share=network` (AI backends, engine downloads) and `--filesystem=home:ro`
   (files to inspect, passed by path), plus `--filesystem=xdg-documents/Anything:create` so the
   default projects folder can be made and written (#505).

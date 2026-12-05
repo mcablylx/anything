@@ -32,15 +32,15 @@ def render(template: bytes, version: str, commit: str) -> bytes:
     for key in ASSOCIATIONS:
         data.pop(key, None)
     data.update(
-        CFBundleDisplayName="CraftAnything Nightly",
-        CFBundleName="CraftAnything Nightly",
+        CFBundleDisplayName="Anything Nightly",
+        CFBundleName="Anything Nightly",
         CFBundleIdentifier=IDENTIFIER,
-        CFBundleExecutable="CraftAnything",
+        CFBundleExecutable="Anything",
         CFBundleIconFile="anything-nightly",
         CFBundleShortVersionString=match[1],
         CFBundleVersion=match[1],
-        CraftAnythingVersion=version,
-        CraftAnythingBuildCommit=commit,
+        AnythingVersion=version,
+        AnythingBuildCommit=commit,
     )
     return plistlib.dumps(data, fmt=plistlib.FMT_XML, sort_keys=False)
 

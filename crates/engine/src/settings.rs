@@ -382,7 +382,7 @@ pub fn config_dir() -> PathBuf {
     if let Some(exe_dir) = std::env::current_exe().ok().and_then(|p| p.parent().map(Path::to_path_buf))
         && exe_dir.join("portable.txt").exists()
     {
-        return exe_dir.join("CraftAnythingData");
+        return exe_dir.join("AnythingData");
     }
     dirs::config_dir().map(|d| d.join("anything")).unwrap_or_else(|| PathBuf::from(".anything"))
 }
