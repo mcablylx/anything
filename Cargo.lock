@@ -284,6 +284,343 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
 
 [[package]]
+name = "anything"
+version = "0.7.0"
+dependencies = [
+ "anything-ai",
+ "anything-engine",
+ "anything-platform",
+ "anything-setup",
+ "anything-ui-egui",
+ "craft-nightly",
+ "eframe",
+ "log",
+ "rfd",
+ "tempfile",
+ "winresource",
+]
+
+[[package]]
+name = "anything-ai"
+version = "0.7.0"
+dependencies = [
+ "anything-engine",
+ "anything-engines",
+ "anything-evidence",
+ "anything-formats",
+ "anything-platform",
+ "anything-testkit",
+ "base64 0.22.1",
+ "dirs",
+ "icu_locale_core",
+ "keyring",
+ "log",
+ "regex",
+ "schemars",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "toml 0.9.12+spec-1.1.0",
+ "ureq",
+ "yaml-rust2",
+]
+
+[[package]]
+name = "anything-analysis"
+version = "0.7.0"
+dependencies = [
+ "anything-disasm",
+ "anything-evidence",
+ "anything-formats",
+ "anything-js",
+ "anything-testkit",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "anything-cli"
+version = "0.7.0"
+dependencies = [
+ "anything-ai",
+ "anything-engine",
+ "anything-engines",
+ "anything-evidence",
+ "anything-mcp",
+ "anything-platform",
+ "anything-setup",
+ "clap",
+ "ctrlc",
+ "log",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "winresource",
+]
+
+[[package]]
+name = "anything-disasm"
+version = "0.7.0"
+dependencies = [
+ "anything-formats",
+ "anything-testkit",
+ "iced-x86",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+ "wasmparser 0.261.0",
+ "yaxpeax-arch",
+ "yaxpeax-arm",
+]
+
+[[package]]
+name = "anything-engine"
+version = "0.7.0"
+dependencies = [
+ "anything-analysis",
+ "anything-disasm",
+ "anything-engines",
+ "anything-evidence",
+ "anything-formats",
+ "anything-js",
+ "anything-platform",
+ "anything-testkit",
+ "base64 0.22.1",
+ "bitflags 2.13.2",
+ "craft-sniff",
+ "dirs",
+ "hex",
+ "image",
+ "log",
+ "png 0.17.16",
+ "regex",
+ "schemars",
+ "serde",
+ "serde_json",
+ "serde_path_to_error",
+ "sha1 0.10.7",
+ "sha2 0.10.9",
+ "tempfile",
+ "thiserror 2.0.21",
+ "toml 0.9.12+spec-1.1.0",
+]
+
+[[package]]
+name = "anything-engines"
+version = "0.7.0"
+dependencies = [
+ "anything-evidence",
+ "anything-formats",
+ "anything-platform",
+ "anything-testkit",
+ "base64 0.22.1",
+ "hex",
+ "log",
+ "rcgen",
+ "rustls",
+ "serde",
+ "serde_json",
+ "sha1 0.10.7",
+ "sha2 0.10.9",
+ "tempfile",
+ "thiserror 2.0.21",
+ "toml 0.9.12+spec-1.1.0",
+ "ureq",
+ "wasmtime",
+ "winreg 0.55.0",
+]
+
+[[package]]
+name = "anything-evidence"
+version = "0.7.0"
+dependencies = [
+ "hex",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "anything-formats"
+version = "0.7.0"
+dependencies = [
+ "anything-testkit",
+ "bzip2-rs",
+ "craft-android-res",
+ "craft-dds",
+ "craft-dex",
+ "craft-elf",
+ "craft-evm",
+ "craft-har",
+ "craft-java-class",
+ "craft-jsonc",
+ "craft-macho",
+ "craft-mime",
+ "craft-pcap",
+ "craft-pe",
+ "craft-pkcs7",
+ "craft-plist",
+ "craft-sourcemap",
+ "craft-sqlite",
+ "craft-tar",
+ "craft-wasm",
+ "craft-zip",
+ "lzma-rs",
+ "miniz_oxide 0.8.9",
+ "object 0.36.7",
+ "p256 0.13.2",
+ "p384 0.13.1",
+ "rsa 0.9.10",
+ "rustc-demangle",
+ "ruzstd",
+ "semver",
+ "serde",
+ "serde_json",
+ "sha1 0.10.7",
+ "sha2 0.10.9",
+ "texture2ddecoder",
+ "thiserror 2.0.21",
+ "wasmparser 0.261.0",
+ "wasmprinter 0.261.0",
+]
+
+[[package]]
+name = "anything-js"
+version = "0.7.0"
+dependencies = [
+ "anything-formats",
+ "anything-testkit",
+ "hex",
+ "oxc_allocator",
+ "oxc_ast",
+ "oxc_ast_visit",
+ "oxc_codegen",
+ "oxc_parser",
+ "oxc_semantic",
+ "oxc_span",
+ "oxc_syntax",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "anything-mcp"
+version = "0.7.0"
+dependencies = [
+ "anything-engine",
+ "anything-evidence",
+ "anything-platform",
+ "craft-jsonrpc",
+ "craft-mcp-server",
+ "log",
+ "serde",
+ "serde_json",
+ "tempfile",
+]
+
+[[package]]
+name = "anything-platform"
+version = "0.7.0"
+dependencies = [
+ "anything-evidence",
+ "base64 0.22.1",
+ "hex",
+ "log",
+ "nix 0.31.3",
+ "objc2-app-kit 0.3.2",
+ "objc2-core-graphics",
+ "portable-pty",
+ "process-wrap",
+ "reflink-copy",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tempfile",
+ "vt100",
+ "windows",
+ "x11rb",
+ "xcap",
+]
+
+[[package]]
+name = "anything-setup"
+version = "0.7.0"
+dependencies = [
+ "anything-engine",
+ "anything-engines",
+ "anything-evidence",
+ "anything-formats",
+ "anything-platform",
+ "log",
+ "schemars",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "toml 0.9.12+spec-1.1.0",
+ "toml_edit",
+ "yaml-rust2",
+]
+
+[[package]]
+name = "anything-testkit"
+version = "0.7.0"
+dependencies = [
+ "miniz_oxide 0.8.9",
+ "p256 0.13.2",
+ "rand 0.8.8",
+ "rsa 0.9.10",
+ "serde_json",
+ "sha1 0.10.7",
+ "sha2 0.10.9",
+]
+
+[[package]]
+name = "anything-ui-egui"
+version = "0.7.0"
+dependencies = [
+ "anything-ai",
+ "anything-engine",
+ "anything-engines",
+ "anything-platform",
+ "anything-setup",
+ "anything-testkit",
+ "arboard",
+ "craft-update",
+ "eframe",
+ "egui",
+ "egui_extras",
+ "egui_kittest",
+ "log",
+ "muda",
+ "pollster 0.4.0",
+ "rfd",
+ "serde",
+ "serde_json",
+ "sys-locale",
+ "tempfile",
+]
+
+[[package]]
+name = "anything-web"
+version = "0.7.0"
+dependencies = [
+ "anything-analysis",
+ "anything-evidence",
+ "anything-formats",
+ "eframe",
+ "egui",
+ "log",
+ "rfd",
+ "serde_json",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "web-sys",
+]
+
+[[package]]
 name = "arbitrary"
 version = "1.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1316,343 +1653,6 @@ source = "git+https://github.com/storytold/craft-libs?rev=cdee9b8ab6183231460956
 dependencies = [
  "serde",
  "thiserror 2.0.21",
-]
-
-[[package]]
-name = "anything"
-version = "0.7.0"
-dependencies = [
- "anything-ai",
- "anything-engine",
- "anything-platform",
- "anything-setup",
- "anything-ui-egui",
- "craft-nightly",
- "eframe",
- "log",
- "rfd",
- "tempfile",
- "winresource",
-]
-
-[[package]]
-name = "anything-ai"
-version = "0.7.0"
-dependencies = [
- "base64 0.22.1",
- "anything-engine",
- "anything-engines",
- "anything-evidence",
- "anything-formats",
- "anything-platform",
- "anything-testkit",
- "dirs",
- "icu_locale_core",
- "keyring",
- "log",
- "regex",
- "schemars",
- "serde",
- "serde_json",
- "tempfile",
- "toml 0.9.12+spec-1.1.0",
- "ureq",
- "yaml-rust2",
-]
-
-[[package]]
-name = "anything-analysis"
-version = "0.7.0"
-dependencies = [
- "anything-disasm",
- "anything-evidence",
- "anything-formats",
- "anything-js",
- "anything-testkit",
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "anything-cli"
-version = "0.7.0"
-dependencies = [
- "clap",
- "anything-ai",
- "anything-engine",
- "anything-engines",
- "anything-evidence",
- "anything-mcp",
- "anything-platform",
- "anything-setup",
- "ctrlc",
- "log",
- "serde",
- "serde_json",
- "tempfile",
- "winresource",
-]
-
-[[package]]
-name = "anything-disasm"
-version = "0.7.0"
-dependencies = [
- "anything-formats",
- "anything-testkit",
- "iced-x86",
- "serde",
- "serde_json",
- "thiserror 2.0.21",
- "wasmparser 0.261.0",
- "yaxpeax-arch",
- "yaxpeax-arm",
-]
-
-[[package]]
-name = "anything-engine"
-version = "0.7.0"
-dependencies = [
- "base64 0.22.1",
- "bitflags 2.13.2",
- "anything-analysis",
- "anything-disasm",
- "anything-engines",
- "anything-evidence",
- "anything-formats",
- "anything-js",
- "anything-platform",
- "anything-testkit",
- "craft-sniff",
- "dirs",
- "hex",
- "image",
- "log",
- "png 0.17.16",
- "regex",
- "schemars",
- "serde",
- "serde_json",
- "serde_path_to_error",
- "sha1 0.10.7",
- "sha2 0.10.9",
- "tempfile",
- "thiserror 2.0.21",
- "toml 0.9.12+spec-1.1.0",
-]
-
-[[package]]
-name = "anything-engines"
-version = "0.7.0"
-dependencies = [
- "base64 0.22.1",
- "anything-evidence",
- "anything-formats",
- "anything-platform",
- "anything-testkit",
- "hex",
- "log",
- "rcgen",
- "rustls",
- "serde",
- "serde_json",
- "sha1 0.10.7",
- "sha2 0.10.9",
- "tempfile",
- "thiserror 2.0.21",
- "toml 0.9.12+spec-1.1.0",
- "ureq",
- "wasmtime",
- "winreg 0.55.0",
-]
-
-[[package]]
-name = "anything-evidence"
-version = "0.7.0"
-dependencies = [
- "hex",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "anything-formats"
-version = "0.7.0"
-dependencies = [
- "bzip2-rs",
- "craft-android-res",
- "anything-testkit",
- "craft-dds",
- "craft-dex",
- "craft-elf",
- "craft-evm",
- "craft-har",
- "craft-java-class",
- "craft-jsonc",
- "craft-macho",
- "craft-mime",
- "craft-pcap",
- "craft-pe",
- "craft-pkcs7",
- "craft-plist",
- "craft-sourcemap",
- "craft-sqlite",
- "craft-tar",
- "craft-wasm",
- "craft-zip",
- "lzma-rs",
- "miniz_oxide 0.8.9",
- "object 0.36.7",
- "p256 0.13.2",
- "p384 0.13.1",
- "rsa 0.9.10",
- "rustc-demangle",
- "ruzstd",
- "semver",
- "serde",
- "serde_json",
- "sha1 0.10.7",
- "sha2 0.10.9",
- "texture2ddecoder",
- "thiserror 2.0.21",
- "wasmparser 0.261.0",
- "wasmprinter 0.261.0",
-]
-
-[[package]]
-name = "anything-js"
-version = "0.7.0"
-dependencies = [
- "anything-formats",
- "anything-testkit",
- "hex",
- "oxc_allocator",
- "oxc_ast",
- "oxc_ast_visit",
- "oxc_codegen",
- "oxc_parser",
- "oxc_semantic",
- "oxc_span",
- "oxc_syntax",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "thiserror 2.0.21",
-]
-
-[[package]]
-name = "anything-mcp"
-version = "0.7.0"
-dependencies = [
- "anything-engine",
- "anything-evidence",
- "anything-platform",
- "craft-jsonrpc",
- "craft-mcp-server",
- "log",
- "serde",
- "serde_json",
- "tempfile",
-]
-
-[[package]]
-name = "anything-platform"
-version = "0.7.0"
-dependencies = [
- "base64 0.22.1",
- "anything-evidence",
- "hex",
- "log",
- "nix 0.31.3",
- "objc2-app-kit 0.3.2",
- "objc2-core-graphics",
- "portable-pty",
- "process-wrap",
- "reflink-copy",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "tempfile",
- "vt100",
- "windows",
- "x11rb",
- "xcap",
-]
-
-[[package]]
-name = "anything-setup"
-version = "0.7.0"
-dependencies = [
- "anything-engine",
- "anything-engines",
- "anything-evidence",
- "anything-formats",
- "anything-platform",
- "log",
- "schemars",
- "serde",
- "serde_json",
- "tempfile",
- "toml 0.9.12+spec-1.1.0",
- "toml_edit",
- "yaml-rust2",
-]
-
-[[package]]
-name = "anything-testkit"
-version = "0.7.0"
-dependencies = [
- "miniz_oxide 0.8.9",
- "p256 0.13.2",
- "rand 0.8.8",
- "rsa 0.9.10",
- "serde_json",
- "sha1 0.10.7",
- "sha2 0.10.9",
-]
-
-[[package]]
-name = "anything-ui-egui"
-version = "0.7.0"
-dependencies = [
- "arboard",
- "anything-ai",
- "anything-engine",
- "anything-engines",
- "anything-platform",
- "anything-setup",
- "anything-testkit",
- "craft-update",
- "eframe",
- "egui",
- "egui_extras",
- "egui_kittest",
- "log",
- "muda",
- "pollster 0.4.0",
- "rfd",
- "serde",
- "serde_json",
- "sys-locale",
- "tempfile",
-]
-
-[[package]]
-name = "anything-web"
-version = "0.7.0"
-dependencies = [
- "anything-analysis",
- "anything-evidence",
- "anything-formats",
- "eframe",
- "egui",
- "log",
- "rfd",
- "serde_json",
- "wasm-bindgen",
- "wasm-bindgen-futures",
- "web-sys",
 ]
 
 [[package]]

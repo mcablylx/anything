@@ -8,6 +8,8 @@ MIT OR Apache-2.0 license.
 
 - `anything.svg` — master SVG, also used as the scalable hicolor icon.
 - `anything-1024.png` — 1024 px render.
+- `anything-nightly.svg` — purple variant for Nightly builds.
+- `anything-nightly.png` / `anything-nightly.icns` / `anything-nightly.ico` — Nightly build icons.
 - `anything.icns` — macOS bundle icon.
 - `anything.ico` — Windows icon (16–256).
 - `hicolor/<size>/apps/com.mcablylx.anything.png` — Linux icon theme (16–512).
